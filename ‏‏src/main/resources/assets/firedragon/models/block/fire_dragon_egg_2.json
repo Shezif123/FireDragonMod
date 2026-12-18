@@ -1,0 +1,7 @@
+{
+  "parent": "firedragon:block/fire_dragon_egg_0",
+  "textures": {
+    "egg": "firedragon:block/fire_dragon_egg_2",
+    "particle": "firedragon:block/fire_dragon_egg_2"
+  }
+}

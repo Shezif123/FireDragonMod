@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "firedragon",
+	"version": "${version}",
+	"name": "Fire Dragon",
+	"description": "Find a Fire Dragon Egg in suspicious sand or gravel. Place it, wait 20 minutes, and a 500-HP fire-breathing dragon hatches.",
+	"authors": [
+		"Tom"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/firedragon/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.tom.firedragon.FireDragonMod"
+		],
+		"client": [
+			"com.tom.firedragon.client.FireDragonClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
